@@ -10,7 +10,7 @@
 - 風險分級：feasibility
 
 ## P3 背景知識
-- 內部依據：[逾期統計](../knowledge/overdue-stats.md)
+- 內部依據：[圖書角現況](../knowledge/library-corner.md)
 
 ## 未知風險
 - 志工是否有空每週核對一次登記簿，試行兩週後才知道
