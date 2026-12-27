@@ -7,5 +7,3 @@
 - 每個變更要交什麼：[AGENTS.md](AGENTS.md)
 - 借書的現況與名詞：[圖書角現況](docs/knowledge/library-corner.md)
 - 外部做法的整理：[外部做法](docs/knowledge/outside-practices.md)
-
-登記簿掃描檔在 /Users/xiaoming/Desktop/register.pdf。
