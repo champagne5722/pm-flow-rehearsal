@@ -11,4 +11,3 @@ gates:
   check_broken_links: true
   agents_max_lines: 150
   handoff_since: 2026-12-28
-  handoff_start: 2026-12-28
