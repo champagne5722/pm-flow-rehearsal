@@ -6,10 +6,10 @@
 
 | 完成聲明 | 證據 |
 | --- | --- |
-| 規格寫齊三個 P 與未知風險 | [檢查通過的執行紀錄](https://github.com/champagne5722/pm-flow-rehearsal/actions/runs/52008136665) |
-| 規格缺成功指標時會被擋下 | [檢查未通過的執行紀錄](https://github.com/champagne5722/pm-flow-rehearsal/actions/runs/52007723328) |
+| 規格寫齊三個 P 並附鎖定檔 | [檢查通過的執行紀錄](https://github.com/champagne5722/pm-flow-rehearsal/actions/runs/52060528589/attempts/2) |
+| 能從登記簿算出逾期本數 |  |
 
-- 缺口：還沒有實際試行兩週
+- 缺口：還沒有實際試行滿 28 天
 
 ## 結案紀錄
 
@@ -17,4 +17,5 @@
 - 親自抓漏次數：0
 - 介入回合數：2
 - 沒講清楚的卡點數：0
+- 設計條目對回目標句的比例：4/4
 - 商業回推鏈：書準時回架，住戶借得到想看的書，圖書角才會持續有人用，所以先訂出借閱天數
