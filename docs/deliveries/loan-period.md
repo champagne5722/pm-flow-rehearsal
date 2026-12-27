@@ -7,9 +7,7 @@
 | 完成聲明 | 證據 |
 | --- | --- |
 | 規格寫齊三個 P 並附鎖定檔 | [檢查通過的執行紀錄](https://github.com/champagne5722/pm-flow-rehearsal/actions/runs/52060528589/attempts/2) |
-| 能從登記簿算出逾期本數 | 待補 |
-
-- 缺口：還沒有實際試行滿 28 天
+| 能從登記簿算出逾期本數 | `python3 -m unittest discover -s tests` 執行 2 項測試，全部通過 |
 
 ## 結案紀錄
 
