@@ -16,7 +16,8 @@
 - 風險分級：feasibility
 
 ## P3 背景知識
-- 內部依據：[逾期統計](../knowledge/overdue-stats.md)
+- 內部依據：[圖書角現況](../knowledge/library-corner.md)
+- 每月約有 12 本書超過 30 天沒有歸還，來源：[圖書角現況](../knowledge/library-corner.md)
 
 ### 系統現況衝擊表
 
