@@ -9,9 +9,10 @@
 | 規格寫齊三個 P 並附鎖定檔 | [檢查通過的執行紀錄](https://github.com/champagne5722/pm-flow-rehearsal/actions/runs/52060528589/attempts/2) |
 | 能從登記簿算出逾期本數 | `python3 -m unittest discover -s tests` 執行 2 項測試，全部通過 |
 
+- 缺口：還沒有實際試行滿 28 天
+
 ## 結案紀錄
 
-- 看不懂次數：1
 - 親自抓漏次數：0
 - 介入回合數：2
 - 沒講清楚的卡點數：0
