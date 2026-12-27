@@ -13,4 +13,4 @@ def overdue(rows, today):
 
 if __name__ == "__main__":
     with open(sys.argv[1], encoding="utf-8") as fh:
-        print(f"逾期 {overdue(csv.DictReader(fh), datetime.date.today())} 本")
+        print(f"逾期未還 {overdue(csv.DictReader(fh), datetime.date.today())} 本")
